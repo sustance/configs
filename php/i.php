@@ -5,7 +5,7 @@
  <!--<link rel="stylesheet" href="https://sustance.github.io/head.css" />-->
 </head>
 <body>
- <h2>
+
 <svg
    width="360"
    height="76"
