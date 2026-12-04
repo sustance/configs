@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <title>IDNIX</title>
- <link rel="stylesheet" href="https://sustance.github.io/head.css" />
+ <!--<link rel="stylesheet" href="https://sustance.github.io/head.css" />-->
 </head>
 <body>
  <h2>
