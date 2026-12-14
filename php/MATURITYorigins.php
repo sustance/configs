@@ -1,3 +1,10 @@
+from 61026, 60724, 0.70, hk:, h,hs^c135 ►
+to   70125, 61023, 0.45, hk:, h,hs^c140 ►  how can be placed 2 days early?
+
+from 
+to   70125, 61023, 0.45, hk:, h,hs^c140🆕 where from
+
+
 from 60930, 60630, 1.60, hk:, h,hs^c133 ✔️
 from 60930, 60630, 2.00, hk:, h,hs^c134 ✔️
                  = 3.60
