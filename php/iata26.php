@@ -559,7 +559,6 @@ foreach ($output_with_ff as $line) {
 echo "</php>";
 
 echo <<<NOTES
-```
 Notes:
 - rd/train/ferry for all border crossings
   to fill the logical gaps in the sequence
@@ -570,10 +569,11 @@ Notes:
 - Home can be any of HKG/SZX/CAN
 - FFpt column: ff=credited, blank=missed
 - Total lines processed: 
-</pre>
+
 NOTES;
 echo count($output_with_ff);
-
+echo "</pre>"
+ 
 // === SAVE TO CSV ===
 function saveToCsv($output, $filename) {
     $file = fopen($filename, 'w');
@@ -637,5 +637,4 @@ if (file_put_contents($jsonFile, $jsonData) !== false) {
 } else {
     echo "\nFailed to write JSON file.\n";
 }
-
 ?>
