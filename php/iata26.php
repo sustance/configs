@@ -561,12 +561,12 @@ echo "</php>";
 
 echo <<<NOTES
 Notes:
-- rd/train/ferry for all border crossings
-  to fill the logical gaps in the sequence
-- x in points col means no points scheme
+- tr,rd,fe,walk for all border crossings
+  and any sequence gaps in flights
+- X in points col means no points scheme
 - ## in points means inferred, not checked
-- airline 'tr'=train 'rd'=road 'fe'=ferry
-- Airline code/custom name if plane or not
+- Airline 'tr'=train 'rd'=road 'fe'=ferry
+- Nearby Airport/custom code for tr,rd,fe
 - Home can be any of HKG/SZX/CAN
 - FFpt column: ff=credited, blank=missed
 - Total lines processed: 
