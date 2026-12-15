@@ -632,8 +632,8 @@ foreach ($lines as $line) {
  $jsonData = json_encode($records, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
 
 if (file_put_contents($jsonFile, $jsonData) !== false) {
-    echo "\nSuccessfully saved " . count($records) . " records to $jsonFile </pre> \n";
+    echo "\n- Successfully saved " . count($records) . " records to <br> $jsonFile \n</pre>\n";
 } else {
-    echo "\nFailed to write JSON file.</pre> \n";
+    echo "\n- Failed to write JSON file.</pre> \n";
 }
 ?>
