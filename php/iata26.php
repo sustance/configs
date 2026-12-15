@@ -530,27 +530,28 @@ foreach ($output as $line) {
 // Using Heredoc syntax to avoid markdown formatting issues with backticks and quotes
 
 
-echo <<< TRAVEL
+echo <<< TRAVEL_CHINA
 
 <pre>CHINA DAYS:
-Start ,Days,   Holiday
-261105, 11,
-261007,  9,
-260812,  8,
-260710,  2,
-260608, 13,
-260511, 10,
-260420,  7,
-260327, 14,
-260305,  6,
-260205,  7,
-260107,  8,
-TOTAL , 95, less ?
+Start  , Days, Holiday
+__________________________________
+261105 ,  11 , 
+261007 ,   9 , 
+260812 ,   8 , 
+260710 ,   2 , 
+260608 ,  13 , 
+260511 ,  10 , 
+260420 ,   7 , 
+260327 ,  14 , 
+260305 ,   6 , 
+260205 ,   7 , 
+260107 ,   8 , 
+  TOTAL,  95 , 
   
 TRIPS & POINTS
 Date ,Who,Frm, To , By, Flgt, doy, FFpt
 __________________________________
-TRAVEL;
+TRAVEL_CHINA;
 
 foreach ($output_with_ff as $line) {
     echo $line . "\n";
@@ -569,8 +570,8 @@ Notes:
 - Home can be any of HKG/SZX/CAN
 - FFpt column: ff=credited, blank=missed
 - Total lines processed: 
-
 NOTES;
+
 echo count($output_with_ff);
 echo "</pre>"
  
