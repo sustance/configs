@@ -530,7 +530,7 @@ foreach ($output as $line) {
 // Using Heredoc syntax to avoid markdown formatting issues with backticks and quotes
 
 
-echo <<<TRAVEL
+echo <<< <pre>TRAVEL
 
 CHINA DAYS:
 Start ,Days,   Holiday
@@ -573,7 +573,7 @@ Notes:
 NOTES;
 echo count($output_with_ff);
 
-
+echo "</pre>"
 // === SAVE TO CSV ===
 function saveToCsv($output, $filename) {
     $file = fopen($filename, 'w');
