@@ -530,9 +530,9 @@ foreach ($output as $line) {
 // Using Heredoc syntax to avoid markdown formatting issues with backticks and quotes
 
 
-echo <<< <pre>TRAVEL
+echo <<< TRAVEL
 
-CHINA DAYS:
+<pre>CHINA DAYS:
 Start ,Days,   Holiday
 261105, 11,
 261007,  9,
