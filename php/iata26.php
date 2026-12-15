@@ -529,34 +529,28 @@ foreach ($output as $line) {
 // === OUTPUT RESULTS ===
 // Using Heredoc syntax to avoid markdown formatting issues with backticks and quotes
 
-echo "<pre>";
 
-echo <<<TRAVELSUMMARY
-_** 2026 TRAVEL SUMMARY**_
+echo <<<TRAVEL
 
-** CHINA DAYS **<pre>
-```
-Start ,Days
-------, --- 
-261105, 11
-261007,  9
-260812,  8
-260710,  2
-260608, 13
-260511, 10
-260420,  7
-260327, 14
-260305,  6
-260205,  7
-260107,  8
-```
-  **Total 95** ytd
+CHINA DAYS:
+Start ,Days,   Holiday
+261105, 11,
+261007,  9,
+260812,  8,
+260710,  2,
+260608, 13,
+260511, 10,
+260420,  7,
+260327, 14,
+260305,  6,
+260205,  7,
+260107,  8,
+TOTAL , 95, less ?
   
-**TRIPS & POINTS**
-```
+TRIPS & POINTS
 Date ,Who,Frm, To , By, Flgt, doy, FFpt
 __________________________________
-TRAVELSUMMARY;
+TRAVEL;
 
 foreach ($output_with_ff as $line) {
     echo $line . "\n";
@@ -566,21 +560,19 @@ echo "</php>";
 
 echo <<<NOTES
 ```
-_Notes_
-- rd/train trips for all border crossings
-- rd/train fill the gaps in logical sequence
-- X in points col means not relevant
+Notes:
+- rd/train/ferry for all border crossings
+  to fill the logical gaps in the sequence
+- x in points col means no points scheme
 - ## in points means inferred, not checked
-- airline 'tr' is train, 'rd' is road
-- Airline code/custom name for train stn
-- The item 'K' = 'K M, 'C' = 'J C' aka 'S M'
-- K and C travel together, 'Home Port' HKG
-- FFpt column: ff if credited, blank = missed
+- airline 'tr'=train 'rd'=road 'fe'=ferry
+- Airline code/custom name if plane or not
+- Home can be any of HKG/SZX/CAN
+- FFpt column: ff=credited, blank=missed
 - Total lines processed: 
 NOTES;
 echo count($output_with_ff);
 
-echo "</pre>";
 
 // === SAVE TO CSV ===
 function saveToCsv($output, $filename) {
