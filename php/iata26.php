@@ -571,9 +571,7 @@ Notes:
 - FFpt column: ff=credited, blank=missed
 - Total lines processed: 
 NOTES;
-
 echo count($output_with_ff);
-// echo "</pre>";
  
 // === SAVE TO CSV ===
 function saveToCsv($output, $filename) {
@@ -634,8 +632,8 @@ foreach ($lines as $line) {
  $jsonData = json_encode($records, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
 
 if (file_put_contents($jsonFile, $jsonData) !== false) {
-    echo "\nSuccessfully saved " . count($records) . " records to $jsonFile\n";
+    echo "\nSuccessfully saved " . count($records) . " records to $jsonFile </pre> \n";
 } else {
-    echo "\nFailed to write JSON file.\n";
+    echo "\nFailed to write JSON file.</pre> \n";
 }
 ?>
