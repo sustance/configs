@@ -570,10 +570,10 @@ Notes:
 - Home can be any of HKG/SZX/CAN
 - FFpt column: ff=credited, blank=missed
 - Total lines processed: 
+</pre>
 NOTES;
 echo count($output_with_ff);
 
-echo "</pre>"
 // === SAVE TO CSV ===
 function saveToCsv($output, $filename) {
     $file = fopen($filename, 'w');
