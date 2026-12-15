@@ -573,7 +573,7 @@ Notes:
 NOTES;
 
 echo count($output_with_ff);
-echo "</pre>";
+// echo "</pre>";
  
 // === SAVE TO CSV ===
 function saveToCsv($output, $filename) {
