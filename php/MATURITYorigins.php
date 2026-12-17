@@ -1,4 +1,4 @@
-from Salary
+from Salary 
 to   70310, 61210, 0.41,hkd, h.hs^c145
 
 from dont know
