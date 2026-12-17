@@ -1,8 +1,23 @@
+
+from 70225, 61125, 0.33.hk:, h,hs^c143
+to   70225, 61125, 0.33.hk:, h,hs^c143
+
+from 61124, 60824, 0.03,au:, h,hs^c136 ►
+to   70224, 61124, 0.03,au:, h,hs^c142   
+
+from 61106, 60807, 0.05,us:, c,𓍯se^   ✘
+to   70209, 61109, 0.05,us:, c,𓍯se^   ✘
+
+from 61028, 60428, 0.35,us:, c,𓍯se    ⊝
+to      NO RECORD OF THIS BEING PLACED
+
 from 61026, 60724, 0.70, hk:, h,hs^c135 ►
-to   70125, 61023, 0.45, hk:, h,hs^c140 ►  how can be placed 2 days early?
+to   70125, 61023, 0.45, hk:, h,hs^c140 ► 
 
 from 
 to   70125, 61023, 0.45, hk:, h,hs^c140🆕 where from
+do destination provided
+
 
 from 60930, 60630, 1.60, hk:, h,hs^c133 ✔️
 from 60930, 60630, 2.00, hk:, h,hs^c134 ✔️
