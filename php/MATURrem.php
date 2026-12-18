@@ -165,8 +165,8 @@ usort($entries, function($a, $b) {
 
 // Output
 echo '<pre>
-Matur,Bookd,  ¤n ,¤ , C, Details 
-________________________________
+Matur,Bookd,  ¤n ,¤ , C,Details 
+_______________________________
 ';
 foreach ($entries as $entry) {
     echo $entry['line'];
