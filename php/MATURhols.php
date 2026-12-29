@@ -68,7 +68,21 @@ foreach ($computedHolidays as $holiday) {
     echo "{$holiday['date']} - {$holiday['country']}\n";
 }
 
-echo "</pre>";
+
+echo '<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { margin: 4px; padding: 0; }
+  pre { font-size: 11px; line-height: 1.25; margin: 0; -webkit-text-size-adjust: 100%; }
+</style>
+</head>
+<body>
+<h1>Maturity</h1>
+<pre>
+
 
  $output = ob_get_clean(); // Get buffered output
 
