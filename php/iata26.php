@@ -547,6 +547,7 @@ echo <<< TRAVEL_CHINA
 <pre>CHINA DAYS:
 Start  , Days, Holiday
 __________________________________
+261218 ,  14 ,  
 261105 ,  11 , 
 261007 ,   9 , 
 260812 ,   8 , 
@@ -558,7 +559,7 @@ __________________________________
 260305 ,   6 , 
 260205 ,   7 , 
 260107 ,   8 , 
-  TOTAL,  95 , 
+  TOTAL, 109 , 
   
 TRIPS & POINTS
 Date ,Who,Frm, To , By, Flgt, doy, FFpt
