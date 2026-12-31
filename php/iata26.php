@@ -93,8 +93,11 @@ function processData($data, $year) {
 
 
  $data = ' 
-__MICHAEL/KYM         0000000 jdztr G1668 358z 00
-__JI/CHUN             0000000 jdztr G1668 358z 00
+__MICHAEL/KYM         0000000 hghshatr G1668 361z 00
+__JI/CHUN             0000000 hghshatr G1668 361z 00
+ 
+__MICHAEL/KYM         0000000 jdzhghtr G1668 358z 00
+__JI/CHUN             0000000 jdzhghtr G1668 358z 00
 
 __MICHAEL/KYM         0000000 szxjdztr G902 354z 00
 __JI/CHUN             0000000 szxjdztr G902 354z 00
